@@ -10,7 +10,7 @@
 
 ### 🛠️ Tech Stack & Tools
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,ts,react,nodejs,linux,bash,kali,docker,git,github" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,linux,bash,kali,docker,git,github" />
 
 </div>
 
