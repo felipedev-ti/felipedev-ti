@@ -29,7 +29,7 @@ I like to think across disciplines. I'm building toward being a systems-complete
 
 ### 🎯 Current Focus
 
-I'm building my foundations in Python, C, and Java, working through core programming logic, data structures, and databases, while going deeper into Linux, computer networking, and cybersecurity: how systems communicate, how they fail, and how to defend them. I'm putting it into practice with hands-on projects, starting with a Python-based tool that monitors SSH logs and detects brute-force attempts.
+I'm building my foundations in Python, C, and Java, working through core programming logic, data structures, and databases. Alongside that, I'm going deeper into Linux, computer networking, and cybersecurity, driven by one question: how do systems communicate, how do they fail, and how do we defend them? I believe that understanding what happens beneath the abstractions is what makes someone a better engineer. That's why I study from the bottom up, from the terminal to the network layer, and I learn best by building and breaking things in practice. I'm not in a hurry to collect buzzwords. I'd rather understand things deeply, practice consistently, and develop solid, transferable fundamentals that will carry me toward cybersecurity and enterprise development with Java.
 
 ---
 
