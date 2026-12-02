@@ -35,6 +35,14 @@ I'm building my foundations in Python, C, and Java, working through core program
 
 ### 💼 Experience
 
+### 💼 Experience
+
+**IT Infrastructure & L1 Support Intern, Technology Company** *(Current)*
+
+I work in IT infrastructure and first-level support, helping maintain the servers of the company and of a law firm client, from the physical layer (racks and server structure) up to the operating system. I administer Windows 10/11 through CMD and PowerShell, work comfortably across Linux environments such as Ubuntu and Arch, and handle day-to-day support: OS installation and formatting, backups, connectivity troubleshooting, printer maintenance, and user assistance on Windows 10 Home and 11 Pro. It's the hardware and networking side of the systems-complete engineer I'm working to become, and seeing real systems run, and break, in a real environment shapes how I study networking and cybersecurity.
+
+**General Manager (de facto), Veterinary Hospital**
+
 Before university, I managed pharmacy, laboratory, and inventory operations as de facto general manager at a veterinary hospital, experience that taught me how process, logistics, and systems thinking translate directly into engineering discipline.
 
 ---
