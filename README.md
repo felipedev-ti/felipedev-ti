@@ -35,9 +35,11 @@ I'm building my foundations in Python, C, and Java, working through core program
 
 ### 💼 Experience
 
-**IT Infrastructure & L1 Support Intern, Technology Company** *(Current)*
+**IT Infrastructure & L1 Support Intern, [Company Name]** *(Current)*
 
-I work in IT infrastructure and first-level support, helping maintain the servers of the company and of a law firm client, from the physical layer (racks and server structure) up to the operating system. I administer Windows 10/11 through CMD and PowerShell, work comfortably across Linux environments such as Ubuntu and Arch, and handle day-to-day support: OS installation and formatting, backups, connectivity troubleshooting, printer maintenance, and user assistance on Windows 10 Home and 11 Pro. It's the hardware and networking side of the systems-complete engineer I'm working to become, and seeing real systems run, and break, in a real environment shapes how I study networking and cybersecurity.
+I work across the full scope of IT infrastructure and first-level support, helping maintain the servers and environments of the company and of a law firm client, from the physical layer (racks, cabling, UPS, and hardware diagnostics) up to the operating system and the end user. I administer Windows and Linux environments (Ubuntu, Arch), using CMD, PowerShell, and the Linux terminal for diagnostics and routine tasks. I manage users, permissions, and machines through Active Directory, work with virtualized environments, and handle networking fundamentals such as IP addressing, DHCP, DNS, VPNs, and firewall rules, as well as backup and recovery.
+
+I took the initiative to deploy the GLPI Agent across the company's workstations, enabling detailed hardware and software inventory and deeper visibility into each machine, which works alongside Zabbix for infrastructure monitoring. For support, I use AnyDesk for remote troubleshooting and follow a structured methodology: collecting symptoms, isolating the scope of the problem, testing one hypothesis at a time, and validating the solution. I handle OS installation, backups, connectivity issues, printers, and Windows 10/11 endpoints, escalate tickets with full context (symptoms, tests performed, and logs), and document recurring solutions for the team's knowledge base. Working in a real production environment shows me how systems run and how they fail, which directly shapes my path toward networking and cybersecurity.
 
 **General Manager (de facto), Veterinary Hospital**
 
