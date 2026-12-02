@@ -35,7 +35,7 @@ I'm building my foundations in Python, C, and Java, working through core program
 
 ### 💼 Experience
 
-**IT Infrastructure & L1 Support Intern, [Company Name]** *(Current)*
+**IT Infrastructure & L1 Support Intern, Technology Company** *(Current)*
 
 I work across the full scope of IT infrastructure and first-level support, helping maintain the servers and environments of the company and of a law firm client, from the physical layer (racks, cabling, UPS, and hardware diagnostics) up to the operating system and the end user. I administer Windows and Linux environments (Ubuntu, Arch), using CMD, PowerShell, and the Linux terminal for diagnostics and routine tasks. I manage users, permissions, and machines through Active Directory, work with virtualized environments, and handle networking fundamentals such as IP addressing, DHCP, DNS, VPNs, and firewall rules, as well as backup and recovery.
 
